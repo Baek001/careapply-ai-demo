@@ -1,0 +1,12 @@
+name = "careapply-ai-demo"
+compatibility_date = "2026-05-30"
+pages_build_output_dir = "dist/public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "careapply-ai-db"
+database_id = "34becb9d-7a3b-4dbb-aabd-0e18dad33f79"
+preview_database_id = "DB"
+
+[vars]
+PUBLIC_SERVICE_NAME = "CareApply AI"
